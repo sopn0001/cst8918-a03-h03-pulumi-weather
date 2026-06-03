@@ -1,0 +1,10 @@
+node_modules
+build
+.git
+.cache
+infrastructure
+public/build
+*.md
+*.png
+.env
+.DS_Store
