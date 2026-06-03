@@ -8,3 +8,5 @@ config:
   cst8918-a03-infra:prefixName: cst8918-a03-idrissop
   cst8918-a03-infra:imageTag: v0.3.0
   azure-native:subscriptionId: 7f1f42ba-27c2-42db-bd8b-46f431f4014d
+  cst8918-a03-infra:weatherApiKey:
+    secure: AAABANN+O+kElTErb/IZj2mbjuOY0YfqoFvo6jtgT00NZDG60kG99OzhkVKTp2qTZqGLrs0NH9NOVsKukexNjQ==
